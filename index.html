@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travel Agency — Premium Tours</title>
+</head>
+<header>
+
+  <style>
+    :root{
+      --primary:#fa5f2c;
+      --dark:#747d86;
+      --text:#333a47;
+      --bg:#000305;
+    }
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Arial, Helvetica, sans-serif;}
+    body{background:var(--bg);color:var(--dark);}
+
+    /* HERO */
+    .hero{position:relative;width:100%;height:430px;overflow:hidden;display:flex;align-items:flex-end;color:#fff;}
+    .slide-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.3s ease-in-out;}
+    .slide-img.active{opacity:1;}
+    .hero-text{position:relative;z-index:10;padding:40px;max-width:900px;}
+    .hero-title{font-size:38px;font-weight:700;line-height:1.2;}
+    .hero-sub{color:#e2e8f0;margin-top:10px;font-size:16px;}
+
+    .btn{display:inline-block;padding:12px 20px;background:var(--primary);border-radius:10px;color:#fff;margin-top:18px;font-weight:bold;text-decoration:none;}
+    .hero-box{margin-top:20px;background:linear-gradient(180deg,rgba(0,0,0,.5),rgba(0,0,0,.2));padding:14px;border-radius:14px;font-size:14px;}
+
+    /* SECTIONS */
+    .container{max-width:1200px;margin:50px auto;padding:0 20px;}
+    h2.section-title{font-size:24px;margin-bottom:20px;color:var(--dark);}    
+
+    /* 8 CONTENT CARDS */
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;}
+    .card{background:#f8e4e4;border-radius:14px;overflow:hidden;box-shadow:0 6px 16px rgba(0,0,0,.08);transition:.30s;}
+    .card:hover{transform:translateY(-6px);}    
+    .card img{width:100%;height:150px;object-fit:cover;}
+    .card-body{padding:16px;}
+    .card-title{font-size:17px;font-weight:700;margin-bottom:6px;}
+    .card-text{font-size:14px;color:var(--text);}
+    .tag{display:inline-block;background:#edf2f7;padding:6px 10px;border-radius:8px;font-size:13px;margin-top:12px;}
+    .price{float:right;font-weight:700;margin-top:12px;}
+
+    /* 6 DETAIL CARDS */
+    .details{display:flex;gap:16px;flex-wrap:wrap;margin-top:20px;}
+    .detail{flex:1 1 calc(33% - 16px);min-width:250px;background:#fcfbfb;border-radius:12px;box-shadow:0 8px 20px rgba(0,0,0,.06);display:flex;gap:12px;padding:12px;transition:.25s;}
+    .detail:hover{transform:translateY(-6px);}    
+    .detail img{width:70px;height:70px;border-radius:12px;object-fit:cover;}
+    .detail h4{margin:0;font-size:16px;color:var(--dark);}    
+    .detail p{font-size:13px;margin-top:6px;color:var(--text);}    
+
+    /* FOOTER */
+    footer{margin-top:60px;padding:30px;background:var(--dark);color:#fff;text-align:center;}
+    footer p{margin-top:8px;font-size:14px;color:#cbd5e0;}
+    
+    
+    @media(max-width:700px){
+      .hero{height:350px;}
+      .hero-title{font-size:28px;}
+      .detail{flex:1 1 100%;}
+    }
+  </style>
+
+</header>
+<body>
+
+  <!-- HERO SECTION WITH ANIMATED SLIDER -->
+  <div class="hero">
+    <img src="istockphoto-155439315-612x612.jpg">
+ 
+    <div class="hero-text">
+      <h1 class="hero-title">Explore The World With Comfort & Style</h1>
+      <p class="hero-sub">Top destinations • Premium hotels • Guided tours • Affordable packages</p>
+      <a href="#packages" class="btn">View Packages</a>
+      <div class="hero-box">⚡ Limited Offer: Book Maldives package & get 25% OFF (Valid till Sunday)</div>
+    </div>
+  </div>
+
+
+  <!-- MAIN CONTENT -->
+  <div class="container">
+      <h2 class="section-title">Popular Packages</h2>
+
+      <div class="cards" id="packages">
+        <!-- 8 CARDS -->
+        <div class="card">
+          <img src="pexels-asadphoto-1483053.jpg">
+          <div class="card-body">
+            <div class="card-title">Maldives Luxury Escape</div>
+            <div class="card-text">Overwater villa • Breakfast • Snorkeling • Sunset cruise</div>
+            <span class="tag">5 Nights</span>
+            <span class="price">$1999</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="istockphoto-635758088-612x612.jpg">
+          <div class="card-body">
+            <div class="card-title">Paris Romantic Tour</div>
+            <div class="card-text">City tour • Eiffel Tower • Seine cruise</div>
+            <span class="tag">3 Nights</span>
+            <span class="price">$950</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="bali-rafting-adventure.jpg">
+          <div class="card-body">
+            <div class="card-title">Bali Adventure Trip</div>
+            <div class="card-text">Temples • Surfing • Spa Wellness</div>
+            <span class="tag">7 Nights</span>
+            <span class="price">$1299</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="9ae1c4b2-city-21033-16c1b1c620d.jpg">
+          <div class="card-body">
+            <div class="card-title">Tokyo Modern City Tour</div>
+            <div class="card-text">City attractions • Bullet train experience</div>
+            <span class="tag">5 Days</span>
+            <span class="price">$1800</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="istockphoto-1770660388-612x612.jpg">
+          <div class="card-body">
+            <div class="card-title">Swiss Alps Winter Tour</div>
+            <div class="card-text">Snow adventures • Mountain train</div>
+            <span class="tag">6 Days</span>
+            <span class="price">$1600</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="istockphoto-885125580-612x612.jpg">
+          <div class="card-body">
+            <div class="card-title">New York City Break</div>
+            <div class="card-text">Skyscrapers • Times Square • Museums</div>
+            <span class="tag">4 Days</span>
+            <span class="price">$1200</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="image(1).jpeg">
+          <div class="card-body">
+            <div class="card-title">Egypt Pyramid Tour</div>
+            <div class="card-text">Giza • Nile cruise • Museums</div>
+            <span class="tag">5 Days</span>
+            <span class="price">$1400</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="Colosseum+Rome+2023-10-23+003-2.webp">
+          <div class="card-body">
+            <div class="card-title">Rome Heritage Trip</div>
+            <div class="card-text">Colosseum • City Tour • Historic sites</div>
+            <span class="tag">4 Days</span>
+            <span class="price">$1100</span>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- DETAIL CARDS -->
+      <h2 class="section-title" style="margin-top:40px;">Why Choose Us</h2>
+
+      <div class="details">
+
+        <div class="detail">
+          <img src="istockphoto-619733490-612x612.jpg">
+          <div>
+            <h4>Expert Local Guides</h4>
+            <p>Friendly & professional tour guides everywhere you go.</p>
+          </div>
+        </div>
+
+        <div class="detail">
+          <img src="istockphoto-1494073880-612x612.jpg">
+          <div>
+            <h4>24/7 Customer Support</h4>
+            <p>We assist you before, during & after your tour.</p>
+          </div>
+        </div>
+
+        <div class="detail">
+          <img src="woman-places-stack-50-euro-260nw-2478171063.webp">
+          <div>
+            <h4>Safe & Secure Bookings</h4>
+            <p>Verified hotels, flights & transport — always reliable.</p>
+          </div>
+        </div>
+
+        <div class="detail">
+          <img src="images(2).jpeg">
+          <div>
+            <h4>Premium Hotels</h4>
+            <p>Stay in top-rated luxury properties with comfort.</p>
+          </div>
+        </div>
+
+        <div class="detail">
+          <img src="gettyimages-1081422898-612x612.jpg">
+          <div>
+            <h4>Culinary Experiences</h4>
+            <p>Food tours & cultural dining included in top packages.</p>
+          </div>
+        </div>
+
+        <div class="detail">
+          <img src="images(3).jpeg">
+          <div>
+            <h4>Custom Adventures</h4>
+            <p>We create fully personalized tour plans for you.</p>
+          </div>
+        </div>
+
+      </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <h3>Travel Agency - Premium Tours</h3>
+    <p>Email: support@travelagency.com | Phone: +1 555-123-456</p>
+    <p>© 2025 All Rights Reserved</p>
+  </footer>
+
+
+  <!-- SLIDER SCRIPT -->
+  <script>
+    const slides = document.querySelectorAll('.slide-img');
+    let index = 0;
+
+    setInterval(()=>{
+      slides[index].classList.remove('active');
+      index = (index + 1) % slides.length;
+      slides[index].classList.add('active');
+    }, 3000);
+  </script>
+
+</body>
+</html>
